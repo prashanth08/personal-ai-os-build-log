@@ -27,3 +27,5 @@ AI infrastructure, compute and memory systems; investments and personal finance;
 
 ## What I'm building next
 An agent marketplace packaging this system for other leaders — flagship chief-of-staff setup, second-brain system, and lead agents, with applications reviewed manually. Quality bar first, scale second.
+
+Live preview: [AI Agent Marketplace](https://muse.ai/s/ai-agent-marketplace-fxj7xzdnxc87xcxb/yMW--OtoSgirD37PNf2U5Uty0YPZ7dlrHthKJiLbc2w)

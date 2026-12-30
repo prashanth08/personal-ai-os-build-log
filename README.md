@@ -17,3 +17,7 @@ My personal AI operating system: one cloud agent, delegating sub-agents, a git-v
 - Information-dense interfaces built for the task, not app-hopping.
 - Approvals stay human for anything consequential.
 - Private data stays private; this log shows the system, not the contents.
+
+## See it live
+
+**[AI Agent Marketplace — live preview](https://muse.ai/s/ai-agent-marketplace-fxj7xzdnxc87xcxb/yMW--OtoSgirD37PNf2U5Uty0YPZ7dlrHthKJiLbc2w)** — browse the system, the lead agents, and how to work with it.
