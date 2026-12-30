@@ -1,7 +1,7 @@
 # My Personal AI OS — Build Log
 Public, sanitised progress log. No private information: no family, health, finances, accounts, locations, or employer-internal details.
 
-Inspired by Matt Wood's post on using AI as a primary computer: one cloud agent, delegating sub-agents, a git-versioned knowledge base, shared runbooks, voice-first input, agent-built interfaces, and a whiteboard home surface.
+My personal AI operating system: one cloud agent, delegating sub-agents, a git-versioned knowledge base, shared runbooks, voice-first input, agent-built interfaces, and a whiteboard home surface.
 
 ## Progress
 - 2026-12-29: Chose architecture — enhance existing cloud agent over self-hosted VPS / home server.
