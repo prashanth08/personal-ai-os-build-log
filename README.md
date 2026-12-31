@@ -6,7 +6,7 @@ This repo is the public build log: the architecture, the operating model, and th
 
 ## See it live
 
-**[AI Agent Marketplace — live preview](https://muse.ai/s/ai-agent-marketplace-fxj7xzdnxc87xcxb/yMW--OtoSgirD37PNf2U5Uty0YPZ7dlrHthKJiLbc2w)** — browse the system, the lead agents, and how to work with it.
+**[AI Agent Marketplace — live preview](https://muse.ai/s/ai-agent-marketplace-fxj7xzdnxcxb/yMW--OtoSgirD37PNf2U5Uty0YPZ7dlrHthKJiLbc2w)** — browse the system, the lead agents, and how to work with it.
 
 ## How it works
 
@@ -34,7 +34,10 @@ Full detail: [OPERATING-MODEL.md](OPERATING-MODEL.md) — architecture, principl
 
 ## Progress
 
+- 2026-12-30: Medium series — Article 1 (personal OS) published Dec 29: [I stopped managing apps. I started managing agents.](https://prashanth08.medium.com/i-stopped-managing-apps-i-started-managing-agents-9c2661469a5e); Article 2 (engineering org with agents) published Dec 30: [Running an engineering org with agents: what I built in two days and how to copy it](https://prashanth08.medium.com/running-an-engineering-org-with-agents-what-i-built-in-two-days-and-how-to-copy-it-984c5dc4929c); Article 3 ("Ready means ready") planned; Article 4 (a brain that feeds itself) planned. See `build-log/2026-12-30.md`.
+- 2026-12-30: Chief-of-staff + leads operating pattern in place; feed-to-brain (YouTube / Patreon) done; PR pipeline with a ready gate; guardrails in place.
+- 2026-12-30: Metrics collection starting in January.
 - 2026-12-29: Chief-of-staff + lead-agent charters published; operating model and interest deep dives live.
 - 2026-12-29: AI Agent Marketplace launched as a public preview — packaging this system for other leaders.
 - 2026-12-29: Git knowledge base, runbook index, whiteboard home surface, and weekly export/merge cadence established.
-- Next: richer runbooks, voice-first setup, weekly build-log updates.
+- Next: publish Article 3 ("Ready means ready"), then Article 4 (a brain that feeds itself); richer runbooks, voice-first setup, weekly build-log updates, and metrics starting in January.
