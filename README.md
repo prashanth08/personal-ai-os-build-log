@@ -34,10 +34,11 @@ Full detail: [OPERATING-MODEL.md](OPERATING-MODEL.md) — architecture, principl
 
 ## Progress
 
-- 2026-12-30: Medium series — Article 1 (personal OS) published Dec 29: [I stopped managing apps. I started managing agents.](https://prashanth08.medium.com/i-stopped-managing-apps-i-started-managing-agents-9c2661469a5e); Article 2 (engineering org with agents) published Dec 30: [Running an engineering org with agents: what I built in two days and how to copy it](https://prashanth08.medium.com/running-an-engineering-org-with-agents-what-i-built-in-two-days-and-how-to-copy-it-984c5dc4929c); Article 3 ("Ready means ready") planned; Article 4 (a brain that feeds itself) planned. See `build-log/2026-12-30.md`.
+- 2026-12-31: Medium series — Article 1 (personal OS) published Dec 29: [I stopped managing apps. I started managing agents.](https://prashanth08.medium.com/i-stopped-managing-apps-i-started-managing-agents-9c2661469a5e); Article 2 (engineering org with agents) published Dec 30: [Running an engineering org with agents: what I built in two days and how to copy it](https://prashanth08.medium.com/running-an-engineering-org-with-agents-what-i-built-in-two-days-and-how-to-copy-it-984c5dc4929c); Article 3 ("Ready means ready") published Dec 31: [Ready means ready: how I make agent-written code cheap for humans to review](https://prashanth08.medium.com/ready-means-ready-how-i-make-agent-written-code-cheap-for-humans-to-review-4f3d733aa05d); cover photos added to all three Medium articles; Articles 1–3 live; Article 4 (a brain that feeds itself) planned. See `build-log/2026-12-31.md`.
+- 2026-12-31: PR pipeline ready gate — a PR is ready only when intent, scope, validation, and risks are clear at a glance, with checks and open follow-ups stated; keep private, confidential, and company-specific details out of public PRs. See `build-log/2026-12-31.md`.
 - 2026-12-30: Chief-of-staff + leads operating pattern in place; feed-to-brain (YouTube / Patreon) done; PR pipeline with a ready gate; guardrails in place.
 - 2026-12-30: Metrics collection starting in January.
 - 2026-12-29: Chief-of-staff + lead-agent charters published; operating model and interest deep dives live.
 - 2026-12-29: AI Agent Marketplace launched as a public preview — packaging this system for other leaders.
 - 2026-12-29: Git knowledge base, runbook index, whiteboard home surface, and weekly export/merge cadence established.
-- Next: publish Article 3 ("Ready means ready"), then Article 4 (a brain that feeds itself); richer runbooks, voice-first setup, weekly build-log updates, and metrics starting in January.
+- Next: publish Article 4 (a brain that feeds itself); richer runbooks, voice-first setup, weekly build-log updates, and metrics starting in January.
